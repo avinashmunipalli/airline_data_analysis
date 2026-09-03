@@ -1,0 +1,847 @@
+{
+  "kpis": {
+    "total_flights": 14629034,
+    "on_time_pct": 81.27,
+    "cancel_pct": 1.72,
+    "avg_delay_min": 12.53
+  },
+  "worst_airports": [
+    {
+      "airport": "PSE",
+      "airport_name": "Ponce, PR: Mercedita",
+      "total_flights": 1618.0,
+      "total_delayed": 512.0,
+      "weighted_delay_rate": 0.3164,
+      "avg_delay_minutes": 20.66
+    },
+    {
+      "airport": "OTH",
+      "airport_name": "North Bend/Coos Bay, OR: Southwest Oregon Regional",
+      "total_flights": 754.0,
+      "total_delayed": 227.0,
+      "weighted_delay_rate": 0.3011,
+      "avg_delay_minutes": 22.78
+    },
+    {
+      "airport": "EWR",
+      "airport_name": "Newark, NJ: Newark Liberty International",
+      "total_flights": 279987.0,
+      "total_delayed": 82724.0,
+      "weighted_delay_rate": 0.2955,
+      "avg_delay_minutes": 22.18
+    },
+    {
+      "airport": "BQN",
+      "airport_name": "Aguadilla, PR: Rafael Hernandez",
+      "total_flights": 4270.0,
+      "total_delayed": 1256.0,
+      "weighted_delay_rate": 0.2941,
+      "avg_delay_minutes": 19.46
+    },
+    {
+      "airport": "CMX",
+      "airport_name": "Hancock/Houghton, MI: Houghton County Memorial",
+      "total_flights": 1456.0,
+      "total_delayed": 398.0,
+      "weighted_delay_rate": 0.2734,
+      "avg_delay_minutes": 24.27
+    },
+    {
+      "airport": "PGV",
+      "airport_name": "Greenville, NC: Pitt Greenville",
+      "total_flights": 976.0,
+      "total_delayed": 264.0,
+      "weighted_delay_rate": 0.2705,
+      "avg_delay_minutes": 15.36
+    },
+    {
+      "airport": "PIB",
+      "airport_name": "Hattiesburg/Laurel, MS: Hattiesburg-Laurel Regional",
+      "total_flights": 1438.0,
+      "total_delayed": 386.0,
+      "weighted_delay_rate": 0.2684,
+      "avg_delay_minutes": 23.45
+    },
+    {
+      "airport": "SFB",
+      "airport_name": "Sanford, FL: Orlando Sanford International",
+      "total_flights": 20361.0,
+      "total_delayed": 5393.0,
+      "weighted_delay_rate": 0.2649,
+      "avg_delay_minutes": 20.0
+    },
+    {
+      "airport": "ORH",
+      "airport_name": "Worcester, MA: Worcester Regional",
+      "total_flights": 2214.0,
+      "total_delayed": 583.0,
+      "weighted_delay_rate": 0.2633,
+      "avg_delay_minutes": 19.57
+    },
+    {
+      "airport": "LWB",
+      "airport_name": "Lewisburg, WV: Greenbrier Valley",
+      "total_flights": 1242.0,
+      "total_delayed": 322.0,
+      "weighted_delay_rate": 0.2593,
+      "avg_delay_minutes": 19.88
+    },
+    {
+      "airport": "CAK",
+      "airport_name": "Akron, OH: Akron-Canton Regional",
+      "total_flights": 13690.0,
+      "total_delayed": 3485.0,
+      "weighted_delay_rate": 0.2546,
+      "avg_delay_minutes": 15.84
+    },
+    {
+      "airport": "AZA",
+      "airport_name": "Phoenix, AZ: Phoenix - Mesa Gateway",
+      "total_flights": 10981.0,
+      "total_delayed": 2792.0,
+      "weighted_delay_rate": 0.2543,
+      "avg_delay_minutes": 17.65
+    },
+    {
+      "airport": "TTN",
+      "airport_name": "Trenton, NJ: Trenton Mercer",
+      "total_flights": 5621.0,
+      "total_delayed": 1429.0,
+      "weighted_delay_rate": 0.2542,
+      "avg_delay_minutes": 18.61
+    },
+    {
+      "airport": "SFO",
+      "airport_name": "San Francisco, CA: San Francisco International",
+      "total_flights": 346905.0,
+      "total_delayed": 86904.0,
+      "weighted_delay_rate": 0.2505,
+      "avg_delay_minutes": 18.07
+    },
+    {
+      "airport": "LGA",
+      "airport_name": "New York, NY: LaGuardia",
+      "total_flights": 342747.0,
+      "total_delayed": 84969.0,
+      "weighted_delay_rate": 0.2479,
+      "avg_delay_minutes": 19.58
+    }
+  ],
+  "worst_carriers": [
+    {
+      "carrier": "F9",
+      "carrier_name": "Frontier Airlines Inc.",
+      "total_flights": 253929.0,
+      "weighted_delay_rate": 0.2665,
+      "cancellation_rate": 0.018,
+      "avg_delay_minutes": 17.38
+    },
+    {
+      "carrier": "B6",
+      "carrier_name": "JetBlue Airways",
+      "total_flights": 602421.0,
+      "weighted_delay_rate": 0.258,
+      "cancellation_rate": 0.0169,
+      "avg_delay_minutes": 17.27
+    },
+    {
+      "carrier": "EV",
+      "carrier_name": "ExpressJet Airlines LLC",
+      "total_flights": 97099.0,
+      "weighted_delay_rate": 0.2508,
+      "cancellation_rate": 0.0429,
+      "avg_delay_minutes": 19.04
+    },
+    {
+      "carrier": "G4",
+      "carrier_name": "Allegiant Air",
+      "total_flights": 201289.0,
+      "weighted_delay_rate": 0.2123,
+      "cancellation_rate": 0.0069,
+      "avg_delay_minutes": 11.91
+    },
+    {
+      "carrier": "EV",
+      "carrier_name": "ExpressJet Airlines Inc.",
+      "total_flights": 240320.0,
+      "weighted_delay_rate": 0.2085,
+      "cancellation_rate": 0.0316,
+      "avg_delay_minutes": 15.93
+    },
+    {
+      "carrier": "UA",
+      "carrier_name": "United Air Lines Inc.",
+      "total_flights": 1247475.0,
+      "weighted_delay_rate": 0.2018,
+      "cancellation_rate": 0.0082,
+      "avg_delay_minutes": 14.19
+    },
+    {
+      "carrier": "AA",
+      "carrier_name": "American Airlines Inc.",
+      "total_flights": 1863594.0,
+      "weighted_delay_rate": 0.2017,
+      "cancellation_rate": 0.0188,
+      "avg_delay_minutes": 13.4
+    },
+    {
+      "carrier": "YV",
+      "carrier_name": "Mesa Airlines Inc.",
+      "total_flights": 443026.0,
+      "weighted_delay_rate": 0.2017,
+      "cancellation_rate": 0.0276,
+      "avg_delay_minutes": 15.43
+    },
+    {
+      "carrier": "MQ",
+      "carrier_name": "Envoy Air",
+      "total_flights": 622802.0,
+      "weighted_delay_rate": 0.1974,
+      "cancellation_rate": 0.0354,
+      "avg_delay_minutes": 10.36
+    },
+    {
+      "carrier": "OH",
+      "carrier_name": "PSA Airlines Inc.",
+      "total_flights": 567761.0,
+      "weighted_delay_rate": 0.1971,
+      "cancellation_rate": 0.0329,
+      "avg_delay_minutes": 13.16
+    },
+    {
+      "carrier": "VX",
+      "carrier_name": "Virgin America",
+      "total_flights": 17670.0,
+      "weighted_delay_rate": 0.1947,
+      "cancellation_rate": 0.0245,
+      "avg_delay_minutes": 8.23
+    },
+    {
+      "carrier": "OO",
+      "carrier_name": "SkyWest Airlines Inc.",
+      "total_flights": 1610582.0,
+      "weighted_delay_rate": 0.1839,
+      "cancellation_rate": 0.0174,
+      "avg_delay_minutes": 14.22
+    },
+    {
+      "carrier": "YX",
+      "carrier_name": "Republic Airline",
+      "total_flights": 642559.0,
+      "weighted_delay_rate": 0.1838,
+      "cancellation_rate": 0.0275,
+      "avg_delay_minutes": 10.63
+    },
+    {
+      "carrier": "NK",
+      "carrier_name": "Spirit Air Lines",
+      "total_flights": 380948.0,
+      "weighted_delay_rate": 0.1818,
+      "cancellation_rate": 0.014,
+      "avg_delay_minutes": 11.98
+    },
+    {
+      "carrier": "WN",
+      "carrier_name": "Southwest Airlines Co.",
+      "total_flights": 2716498.0,
+      "weighted_delay_rate": 0.1817,
+      "cancellation_rate": 0.0191,
+      "avg_delay_minutes": 9.77
+    },
+    {
+      "carrier": "9E",
+      "carrier_name": "Endeavor Air Inc.",
+      "total_flights": 502948.0,
+      "weighted_delay_rate": 0.1754,
+      "cancellation_rate": 0.0211,
+      "avg_delay_minutes": 12.34
+    },
+    {
+      "carrier": "AS",
+      "carrier_name": "Alaska Airlines Inc.",
+      "total_flights": 509230.0,
+      "weighted_delay_rate": 0.1738,
+      "cancellation_rate": 0.0104,
+      "avg_delay_minutes": 7.24
+    },
+    {
+      "carrier": "DL",
+      "carrier_name": "Delta Air Lines Inc.",
+      "total_flights": 1941269.0,
+      "weighted_delay_rate": 0.1407,
+      "cancellation_rate": 0.0028,
+      "avg_delay_minutes": 8.63
+    },
+    {
+      "carrier": "HA",
+      "carrier_name": "Hawaiian Airlines Inc.",
+      "total_flights": 167614.0,
+      "weighted_delay_rate": 0.1086,
+      "cancellation_rate": 0.0023,
+      "avg_delay_minutes": 10.9
+    }
+  ],
+  "seasonality": [
+    {
+      "month": 1,
+      "season_flag": "Winter",
+      "total_flights": 1149795.0,
+      "weighted_delay_rate": 0.176,
+      "cancellation_rate": 0.0293
+    },
+    {
+      "month": 2,
+      "season_flag": "Winter",
+      "total_flights": 1053906.0,
+      "weighted_delay_rate": 0.2057,
+      "cancellation_rate": 0.023
+    },
+    {
+      "month": 3,
+      "season_flag": "Other",
+      "total_flights": 1243824.0,
+      "weighted_delay_rate": 0.1648,
+      "cancellation_rate": 0.024
+    },
+    {
+      "month": 4,
+      "season_flag": "Other",
+      "total_flights": 1208069.0,
+      "weighted_delay_rate": 0.1758,
+      "cancellation_rate": 0.0172
+    },
+    {
+      "month": 5,
+      "season_flag": "Other",
+      "total_flights": 1252765.0,
+      "weighted_delay_rate": 0.1953,
+      "cancellation_rate": 0.0161
+    },
+    {
+      "month": 6,
+      "season_flag": "Other",
+      "total_flights": 1262884.0,
+      "weighted_delay_rate": 0.2276,
+      "cancellation_rate": 0.0189
+    },
+    {
+      "month": 7,
+      "season_flag": "Other",
+      "total_flights": 1304328.0,
+      "weighted_delay_rate": 0.2134,
+      "cancellation_rate": 0.0184
+    },
+    {
+      "month": 8,
+      "season_flag": "Other",
+      "total_flights": 1303033.0,
+      "weighted_delay_rate": 0.2119,
+      "cancellation_rate": 0.0181
+    },
+    {
+      "month": 9,
+      "season_flag": "Other",
+      "total_flights": 1191728.0,
+      "weighted_delay_rate": 0.1498,
+      "cancellation_rate": 0.0152
+    },
+    {
+      "month": 10,
+      "season_flag": "Other",
+      "total_flights": 1250466.0,
+      "weighted_delay_rate": 0.1649,
+      "cancellation_rate": 0.0077
+    },
+    {
+      "month": 11,
+      "season_flag": "Other",
+      "total_flights": 1188631.0,
+      "weighted_delay_rate": 0.1661,
+      "cancellation_rate": 0.009
+    },
+    {
+      "month": 12,
+      "season_flag": "Winter",
+      "total_flights": 1219605.0,
+      "weighted_delay_rate": 0.1932,
+      "cancellation_rate": 0.0103
+    }
+  ],
+  "monthly_full": [
+    {
+      "month": 1,
+      "delay_rate": 0.176,
+      "cancel_rate": 0.0293,
+      "total_flights": 1149795.0
+    },
+    {
+      "month": 2,
+      "delay_rate": 0.2057,
+      "cancel_rate": 0.023,
+      "total_flights": 1053906.0
+    },
+    {
+      "month": 3,
+      "delay_rate": 0.1648,
+      "cancel_rate": 0.024,
+      "total_flights": 1243824.0
+    },
+    {
+      "month": 4,
+      "delay_rate": 0.1758,
+      "cancel_rate": 0.0172,
+      "total_flights": 1208069.0
+    },
+    {
+      "month": 5,
+      "delay_rate": 0.1953,
+      "cancel_rate": 0.0161,
+      "total_flights": 1252765.0
+    },
+    {
+      "month": 6,
+      "delay_rate": 0.2276,
+      "cancel_rate": 0.0189,
+      "total_flights": 1262884.0
+    },
+    {
+      "month": 7,
+      "delay_rate": 0.2134,
+      "cancel_rate": 0.0184,
+      "total_flights": 1304328.0
+    },
+    {
+      "month": 8,
+      "delay_rate": 0.2119,
+      "cancel_rate": 0.0181,
+      "total_flights": 1303033.0
+    },
+    {
+      "month": 9,
+      "delay_rate": 0.1498,
+      "cancel_rate": 0.0152,
+      "total_flights": 1191728.0
+    },
+    {
+      "month": 10,
+      "delay_rate": 0.1649,
+      "cancel_rate": 0.0077,
+      "total_flights": 1250466.0
+    },
+    {
+      "month": 11,
+      "delay_rate": 0.1661,
+      "cancel_rate": 0.009,
+      "total_flights": 1188631.0
+    },
+    {
+      "month": 12,
+      "delay_rate": 0.1932,
+      "cancel_rate": 0.0103,
+      "total_flights": 1219605.0
+    }
+  ],
+  "causes": [
+    {
+      "dominant_cause": "late_aircraft",
+      "num_carrier_airport_months": 15994,
+      "pct_of_rows": 38.9,
+      "avg_delay_rate_when_dominant": 0.2084
+    },
+    {
+      "dominant_cause": "carrier",
+      "num_carrier_airport_months": 14824,
+      "pct_of_rows": 36.1,
+      "avg_delay_rate_when_dominant": 0.1703
+    },
+    {
+      "dominant_cause": "nas",
+      "num_carrier_airport_months": 9939,
+      "pct_of_rows": 24.2,
+      "avg_delay_rate_when_dominant": 0.2072
+    },
+    {
+      "dominant_cause": "weather",
+      "num_carrier_airport_months": 330,
+      "pct_of_rows": 0.8,
+      "avg_delay_rate_when_dominant": 0.1534
+    },
+    {
+      "dominant_cause": "security",
+      "num_carrier_airport_months": 10,
+      "pct_of_rows": 0.0,
+      "avg_delay_rate_when_dominant": 0.0815
+    }
+  ],
+  "worst_pairs": [
+    {
+      "carrier": "UA",
+      "carrier_name": "United Air Lines Inc.",
+      "airport": "BQN",
+      "airport_name": "Aguadilla, PR: Rafael Hernandez",
+      "total_flights": 675.0,
+      "weighted_delay_rate": 0.4148,
+      "cancellation_rate": 0.0074
+    },
+    {
+      "carrier": "F9",
+      "carrier_name": "Frontier Airlines Inc.",
+      "airport": "SFO",
+      "airport_name": "San Francisco, CA: San Francisco International",
+      "total_flights": 2500.0,
+      "weighted_delay_rate": 0.398,
+      "cancellation_rate": 0.016
+    },
+    {
+      "carrier": "HA",
+      "carrier_name": "Hawaiian Airlines Inc.",
+      "airport": "SEA",
+      "airport_name": "Seattle, WA: Seattle/Tacoma International",
+      "total_flights": 1507.0,
+      "weighted_delay_rate": 0.3908,
+      "cancellation_rate": 0.0
+    },
+    {
+      "carrier": "B6",
+      "carrier_name": "JetBlue Airways",
+      "airport": "EWR",
+      "airport_name": "Newark, NJ: Newark Liberty International",
+      "total_flights": 18017.0,
+      "weighted_delay_rate": 0.3815,
+      "cancellation_rate": 0.0247
+    },
+    {
+      "carrier": "EV",
+      "carrier_name": "ExpressJet Airlines LLC",
+      "airport": "DAY",
+      "airport_name": "Dayton, OH: James M Cox/Dayton International",
+      "total_flights": 292.0,
+      "weighted_delay_rate": 0.3801,
+      "cancellation_rate": 0.113
+    },
+    {
+      "carrier": "HA",
+      "carrier_name": "Hawaiian Airlines Inc.",
+      "airport": "PDX",
+      "airport_name": "Portland, OR: Portland International",
+      "total_flights": 1442.0,
+      "weighted_delay_rate": 0.3731,
+      "cancellation_rate": 0.0014
+    },
+    {
+      "carrier": "OO",
+      "carrier_name": "SkyWest Airlines Inc.",
+      "airport": "TPA",
+      "airport_name": "Tampa, FL: Tampa International",
+      "total_flights": 325.0,
+      "weighted_delay_rate": 0.3662,
+      "cancellation_rate": 0.0154
+    },
+    {
+      "carrier": "F9",
+      "carrier_name": "Frontier Airlines Inc.",
+      "airport": "SEA",
+      "airport_name": "Seattle, WA: Seattle/Tacoma International",
+      "total_flights": 1498.0,
+      "weighted_delay_rate": 0.3605,
+      "cancellation_rate": 0.0113
+    },
+    {
+      "carrier": "AA",
+      "carrier_name": "American Airlines Inc.",
+      "airport": "BUR",
+      "airport_name": "Burbank, CA: Bob Hope",
+      "total_flights": 661.0,
+      "weighted_delay_rate": 0.3601,
+      "cancellation_rate": 0.0197
+    },
+    {
+      "carrier": "EV",
+      "carrier_name": "ExpressJet Airlines LLC",
+      "airport": "EWR",
+      "airport_name": "Newark, NJ: Newark Liberty International",
+      "total_flights": 11522.0,
+      "weighted_delay_rate": 0.3564,
+      "cancellation_rate": 0.0803
+    },
+    {
+      "carrier": "EV",
+      "carrier_name": "ExpressJet Airlines Inc.",
+      "airport": "FSD",
+      "airport_name": "Sioux Falls, SD: Joe Foss Field",
+      "total_flights": 289.0,
+      "weighted_delay_rate": 0.3529,
+      "cancellation_rate": 0.083
+    },
+    {
+      "carrier": "EV",
+      "carrier_name": "ExpressJet Airlines Inc.",
+      "airport": "EWR",
+      "airport_name": "Newark, NJ: Newark Liberty International",
+      "total_flights": 22693.0,
+      "weighted_delay_rate": 0.3515,
+      "cancellation_rate": 0.057
+    },
+    {
+      "carrier": "WN",
+      "carrier_name": "Southwest Airlines Co.",
+      "airport": "EWR",
+      "airport_name": "Newark, NJ: Newark Liberty International",
+      "total_flights": 11062.0,
+      "weighted_delay_rate": 0.3498,
+      "cancellation_rate": 0.0444
+    },
+    {
+      "carrier": "F9",
+      "carrier_name": "Frontier Airlines Inc.",
+      "airport": "EWR",
+      "airport_name": "Newark, NJ: Newark Liberty International",
+      "total_flights": 328.0,
+      "weighted_delay_rate": 0.3476,
+      "cancellation_rate": 0.0061
+    },
+    {
+      "carrier": "F9",
+      "carrier_name": "Frontier Airlines Inc.",
+      "airport": "GEG",
+      "airport_name": "Spokane, WA: Spokane International",
+      "total_flights": 397.0,
+      "weighted_delay_rate": 0.3451,
+      "cancellation_rate": 0.0151
+    },
+    {
+      "carrier": "B6",
+      "carrier_name": "JetBlue Airways",
+      "airport": "ORD",
+      "airport_name": "Chicago, IL: Chicago O'Hare International",
+      "total_flights": 5201.0,
+      "weighted_delay_rate": 0.3436,
+      "cancellation_rate": 0.0229
+    },
+    {
+      "carrier": "9E",
+      "carrier_name": "Endeavor Air Inc.",
+      "airport": "EWR",
+      "airport_name": "Newark, NJ: Newark Liberty International",
+      "total_flights": 3015.0,
+      "weighted_delay_rate": 0.343,
+      "cancellation_rate": 0.0342
+    },
+    {
+      "carrier": "G4",
+      "carrier_name": "Allegiant Air",
+      "airport": "FLL",
+      "airport_name": "Fort Lauderdale, FL: Fort Lauderdale-Hollywood International",
+      "total_flights": 6278.0,
+      "weighted_delay_rate": 0.3428,
+      "cancellation_rate": 0.0097
+    },
+    {
+      "carrier": "MQ",
+      "carrier_name": "Envoy Air",
+      "airport": "EWR",
+      "airport_name": "Newark, NJ: Newark Liberty International",
+      "total_flights": 858.0,
+      "weighted_delay_rate": 0.3415,
+      "cancellation_rate": 0.0594
+    },
+    {
+      "carrier": "HA",
+      "carrier_name": "Hawaiian Airlines Inc.",
+      "airport": "SJC",
+      "airport_name": "San Jose, CA: Norman Y. Mineta San Jose International",
+      "total_flights": 1460.0,
+      "weighted_delay_rate": 0.3411,
+      "cancellation_rate": 0.0034
+    }
+  ],
+  "all_carriers": [
+    {
+      "carrier": "F9",
+      "carrier_name": "Frontier Airlines Inc.",
+      "total_flights": 253929.0,
+      "total_delayed": 67660.0,
+      "total_cancelled": 4578.0,
+      "delay_rate": 0.2665,
+      "cancel_rate": 0.018
+    },
+    {
+      "carrier": "B6",
+      "carrier_name": "JetBlue Airways",
+      "total_flights": 602421.0,
+      "total_delayed": 155441.0,
+      "total_cancelled": 10183.0,
+      "delay_rate": 0.258,
+      "cancel_rate": 0.0169
+    },
+    {
+      "carrier": "EV",
+      "carrier_name": "ExpressJet Airlines LLC",
+      "total_flights": 97099.0,
+      "total_delayed": 24357.0,
+      "total_cancelled": 4163.0,
+      "delay_rate": 0.2508,
+      "cancel_rate": 0.0429
+    },
+    {
+      "carrier": "G4",
+      "carrier_name": "Allegiant Air",
+      "total_flights": 201289.0,
+      "total_delayed": 42725.0,
+      "total_cancelled": 1391.0,
+      "delay_rate": 0.2123,
+      "cancel_rate": 0.0069
+    },
+    {
+      "carrier": "EV",
+      "carrier_name": "ExpressJet Airlines Inc.",
+      "total_flights": 240320.0,
+      "total_delayed": 50118.0,
+      "total_cancelled": 7589.0,
+      "delay_rate": 0.2085,
+      "cancel_rate": 0.0316
+    },
+    {
+      "carrier": "UA",
+      "carrier_name": "United Air Lines Inc.",
+      "total_flights": 1247475.0,
+      "total_delayed": 251780.0,
+      "total_cancelled": 10287.0,
+      "delay_rate": 0.2018,
+      "cancel_rate": 0.0082
+    },
+    {
+      "carrier": "AA",
+      "carrier_name": "American Airlines Inc.",
+      "total_flights": 1863594.0,
+      "total_delayed": 375891.0,
+      "total_cancelled": 35096.0,
+      "delay_rate": 0.2017,
+      "cancel_rate": 0.0188
+    },
+    {
+      "carrier": "YV",
+      "carrier_name": "Mesa Airlines Inc.",
+      "total_flights": 443026.0,
+      "total_delayed": 89379.0,
+      "total_cancelled": 12239.0,
+      "delay_rate": 0.2017,
+      "cancel_rate": 0.0276
+    },
+    {
+      "carrier": "MQ",
+      "carrier_name": "Envoy Air",
+      "total_flights": 622802.0,
+      "total_delayed": 122919.0,
+      "total_cancelled": 22073.0,
+      "delay_rate": 0.1974,
+      "cancel_rate": 0.0354
+    },
+    {
+      "carrier": "OH",
+      "carrier_name": "PSA Airlines Inc.",
+      "total_flights": 567761.0,
+      "total_delayed": 111887.0,
+      "total_cancelled": 18696.0,
+      "delay_rate": 0.1971,
+      "cancel_rate": 0.0329
+    },
+    {
+      "carrier": "VX",
+      "carrier_name": "Virgin America",
+      "total_flights": 17670.0,
+      "total_delayed": 3440.0,
+      "total_cancelled": 433.0,
+      "delay_rate": 0.1947,
+      "cancel_rate": 0.0245
+    },
+    {
+      "carrier": "OO",
+      "carrier_name": "SkyWest Airlines Inc.",
+      "total_flights": 1610582.0,
+      "total_delayed": 296127.0,
+      "total_cancelled": 28063.0,
+      "delay_rate": 0.1839,
+      "cancel_rate": 0.0174
+    },
+    {
+      "carrier": "YX",
+      "carrier_name": "Republic Airline",
+      "total_flights": 642559.0,
+      "total_delayed": 118099.0,
+      "total_cancelled": 17651.0,
+      "delay_rate": 0.1838,
+      "cancel_rate": 0.0275
+    },
+    {
+      "carrier": "NK",
+      "carrier_name": "Spirit Air Lines",
+      "total_flights": 380948.0,
+      "total_delayed": 69265.0,
+      "total_cancelled": 5327.0,
+      "delay_rate": 0.1818,
+      "cancel_rate": 0.014
+    },
+    {
+      "carrier": "WN",
+      "carrier_name": "Southwest Airlines Co.",
+      "total_flights": 2716498.0,
+      "total_delayed": 493459.0,
+      "total_cancelled": 51897.0,
+      "delay_rate": 0.1817,
+      "cancel_rate": 0.0191
+    },
+    {
+      "carrier": "9E",
+      "carrier_name": "Endeavor Air Inc.",
+      "total_flights": 502948.0,
+      "total_delayed": 88222.0,
+      "total_cancelled": 10605.0,
+      "delay_rate": 0.1754,
+      "cancel_rate": 0.0211
+    },
+    {
+      "carrier": "AS",
+      "carrier_name": "Alaska Airlines Inc.",
+      "total_flights": 509230.0,
+      "total_delayed": 88517.0,
+      "total_cancelled": 5278.0,
+      "delay_rate": 0.1738,
+      "cancel_rate": 0.0104
+    },
+    {
+      "carrier": "DL",
+      "carrier_name": "Delta Air Lines Inc.",
+      "total_flights": 1941269.0,
+      "total_delayed": 273210.0,
+      "total_cancelled": 5370.0,
+      "delay_rate": 0.1407,
+      "cancel_rate": 0.0028
+    },
+    {
+      "carrier": "HA",
+      "carrier_name": "Hawaiian Airlines Inc.",
+      "total_flights": 167614.0,
+      "total_delayed": 18207.0,
+      "total_cancelled": 387.0,
+      "delay_rate": 0.1086,
+      "cancel_rate": 0.0023
+    }
+  ],
+  "model_comparison": [
+    {
+      "model": "Logistic Regression",
+      "accuracy": 0.6119,
+      "precision": 0.6201,
+      "recall": 0.5732,
+      "f1": 0.5957
+    },
+    {
+      "model": "Random Forest",
+      "accuracy": 0.6564,
+      "precision": 0.6715,
+      "recall": 0.6093,
+      "f1": 0.6389
+    }
+  ]
+}
